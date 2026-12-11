@@ -31,7 +31,6 @@
     "van-rainier-stripes26": [R, "Jessica Carpenter asked about $3,000 a year. Not a match, replace"],
     "lm-skagit-valley": [E, "Benj Drummond, photographer | mail@benjandsara.com"],
     "how-kayak-whitewater": [E, "Confluence Outdoor | form at confluenceoutdoor.com/pages/contact, pick Media Inquiries"],
-    "lab-extraction-rig": [E, "Alibaba seller hzlymachine | Contact Supplier on Alibaba listing 10000012035177"],
     "cd-hero-clubs": [E, "Mushroaming, Daniel Winkler | info@mushroaming.com"],
     "tt-hero-habitat": [E, "Wild Food UK | admin@wildfooduk.com"],
     "turkey-tail-card": [E, "Barbora Batokova, Fungiwoman | form at fungiwoman.com/pages/contact | hello@fungiwoman.com"],
@@ -65,7 +64,7 @@
     "tt-tube-boarding": [R, "London news photo, real commuters"],
     "faq-camp-table-tin": [R, "Shows the steel tin"]
   };
-  var NT = ["cd-paddleboard-group","cd-relay-college","cd-xc-skier","cd-yunnan-hoodoos","coconut-palm-up","couple-tent-beach","desk-journal-coffee","dodge03-diver","e-tent-dusk","ginger-root","hero-stove-pour-ridge-v12","home-bg-coast-dusk","honeycomb","kitchen-blender-greens","kitchen-shake","lab-hand-closeup","lab-powder-coat","lab-steel-tanks","lm-family-reading","lm-how-made-desk","lm-kickoff-fishing-sunset","lm-macro-closeup","lm-office-red-mugs","measured-hiker-sunset-flip","mess-floor","mtb-rider-side","orange-slices","pineapple-smoothie","ski-crew-ridge","tt-airport-crowd","tt-concert-lasers","two-figures-stretching-against-a-sunset-sea","why-desk-coffee","why-pour","yoga-vertical"];
+  var NT = ["cd-paddleboard-group","cd-relay-college","cd-xc-skier","cd-yunnan-hoodoos","coconut-palm-up","couple-tent-beach","desk-journal-coffee","dodge03-diver","e-tent-dusk","ginger-root","home-bg-coast-dusk","honeycomb","kitchen-blender-greens","kitchen-shake","lab-hand-closeup","lab-powder-coat","lab-steel-tanks","lm-family-reading","lm-how-made-desk","lm-kickoff-fishing-sunset","lm-macro-closeup","lm-office-red-mugs","measured-hiker-sunset-flip","mess-floor","mtb-rider-side","orange-slices","pineapple-smoothie","ski-crew-ridge","tt-airport-crowd","tt-concert-lasers","two-figures-stretching-against-a-sunset-sea","why-desk-coffee","why-pour","yoga-vertical"];
   NT.forEach(function (s) { if (!L[s]) L[s] = [N, "Source not checked yet"]; });
 
   var RE = /assets\/(?:photo|cutouts)\/(?:faq\/)?([^\/?#"')]+?)\.(?:jpe?g|webp|png|avif)/i;
